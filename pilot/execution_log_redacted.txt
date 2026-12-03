@@ -1,0 +1,66 @@
+[2026-12-03 15:39:40 +0330] START mode= pilot  output= <USER_HOME>/SR_T_confirmatory_results/pilot
+[2026-12-03 15:39:40 +0330] Installing package: lme4 from https://cloud.r-project.org
+[2026-12-03 15:40:12 +0330] Installing package: lmerTest from https://cloud.r-project.org
+[2026-12-03 15:40:32 +0330] Installing package: pbkrtest from https://cloud.r-project.org
+[2026-12-03 15:41:14 +0330] Preflight PASS: reproducible data, allocations, aggregation, rank and actual lmerTest fit; condition estimates agree.
+[2026-12-03 15:41:18 +0330] Physical cores: 8  workers: 2  seed: 20261207  KR available: TRUE
+[2026-12-03 15:41:18 +0330] Progress restored: 0 / 300 datasets in selected stage.
+[2026-12-03 15:41:18 +0330] Scenario S01 N= 62 dz= 0 dropout= 0 central
+[2026-12-03 15:41:19 +0330] S01 saved 1 - 30 / 30  | stage 30 / 300 (10.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:19 +0330] Outputs refreshed: 30 datasets; 1 complete scenarios.
+[2026-12-03 15:41:19 +0330] Scenario S02 N= 62 dz= 0.41 dropout= 0 central
+[2026-12-03 15:41:20 +0330] S02 saved 1 - 30 / 30  | stage 60 / 300 (20.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:20 +0330] Outputs refreshed: 60 datasets; 2 complete scenarios.
+[2026-12-03 15:41:20 +0330] Scenario S03 N= 62 dz= 0 dropout= 0.1 central
+[2026-12-03 15:41:20 +0330] S03 saved 1 - 30 / 30  | stage 90 / 300 (30.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:20 +0330] Outputs refreshed: 90 datasets; 3 complete scenarios.
+[2026-12-03 15:41:20 +0330] Scenario S04 N= 62 dz= 0.41 dropout= 0.1 central
+[2026-12-03 15:41:21 +0330] S04 saved 1 - 30 / 30  | stage 120 / 300 (40.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:21 +0330] Outputs refreshed: 120 datasets; 4 complete scenarios.
+[2026-12-03 15:41:21 +0330] Scenario S05 N= 62 dz= 0 dropout= 0.15 central
+[2026-12-03 15:41:23 +0330] S05 saved 1 - 30 / 30  | stage 150 / 300 (50.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:23 +0330] Outputs refreshed: 150 datasets; 5 complete scenarios.
+[2026-12-03 15:41:23 +0330] Scenario S06 N= 62 dz= 0.41 dropout= 0.15 central
+[2026-12-03 15:41:25 +0330] S06 saved 1 - 30 / 30  | stage 180 / 300 (60.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:25 +0330] Outputs refreshed: 180 datasets; 6 complete scenarios.
+[2026-12-03 15:41:25 +0330] Scenario S28 N= 62 dz= 0 dropout= 0.15 dyad_period_025
+[2026-12-03 15:41:25 +0330] S28 saved 1 - 30 / 30  | stage 210 / 300 (70.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:26 +0330] Outputs refreshed: 210 datasets; 7 complete scenarios.
+[2026-12-03 15:41:26 +0330] Scenario S29 N= 62 dz= 0 dropout= 0.15 slope_030
+[2026-12-03 15:41:26 +0330] S29 saved 1 - 30 / 30  | stage 240 / 300 (80.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:26 +0330] Outputs refreshed: 240 datasets; 8 complete scenarios.
+[2026-12-03 15:41:26 +0330] Scenario S30 N= 62 dz= 0.41 dropout= 0.15 dyad_period_025
+[2026-12-03 15:41:27 +0330] S30 saved 1 - 30 / 30  | stage 270 / 300 (90.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:27 +0330] Outputs refreshed: 270 datasets; 9 complete scenarios.
+[2026-12-03 15:41:27 +0330] Scenario S31 N= 62 dz= 0.41 dropout= 0.15 slope_030
+[2026-12-03 15:41:27 +0330] S31 saved 1 - 30 / 30  | stage 300 / 300 (100.0%)  | failed method rows in block: 0
+[2026-12-03 15:41:28 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:41:28 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:41:28 +0330] FINISHED selected stage. Results: <USER_HOME>/SR_T_confirmatory_results/pilot
+[2026-12-03 15:42:13 +0330] START mode= pilot  output= <USER_HOME>/SR_T_confirmatory_results/pilot
+[2026-12-03 15:42:14 +0330] Preflight PASS: reproducible data, allocations, aggregation, rank and actual lmerTest fit; condition estimates agree.
+[2026-12-03 15:42:14 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:16 +0330] Physical cores: 8  workers: 2  seed: 20261207  KR available: TRUE
+[2026-12-03 15:42:16 +0330] Progress restored: 300 / 300 datasets in selected stage.
+[2026-12-03 15:42:16 +0330] Scenario S01 N= 62 dz= 0 dropout= 0 central
+[2026-12-03 15:42:17 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:17 +0330] Scenario S02 N= 62 dz= 0.41 dropout= 0 central
+[2026-12-03 15:42:17 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:17 +0330] Scenario S03 N= 62 dz= 0 dropout= 0.1 central
+[2026-12-03 15:42:17 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:17 +0330] Scenario S04 N= 62 dz= 0.41 dropout= 0.1 central
+[2026-12-03 15:42:17 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:17 +0330] Scenario S05 N= 62 dz= 0 dropout= 0.15 central
+[2026-12-03 15:42:17 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:17 +0330] Scenario S06 N= 62 dz= 0.41 dropout= 0.15 central
+[2026-12-03 15:42:18 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:18 +0330] Scenario S28 N= 62 dz= 0 dropout= 0.15 dyad_period_025
+[2026-12-03 15:42:18 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:18 +0330] Scenario S29 N= 62 dz= 0 dropout= 0.15 slope_030
+[2026-12-03 15:42:18 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:18 +0330] Scenario S30 N= 62 dz= 0.41 dropout= 0.15 dyad_period_025
+[2026-12-03 15:42:18 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:18 +0330] Scenario S31 N= 62 dz= 0.41 dropout= 0.15 slope_030
+[2026-12-03 15:42:18 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:18 +0330] Outputs refreshed: 300 datasets; 10 complete scenarios.
+[2026-12-03 15:42:18 +0330] FINISHED selected stage. Results: <USER_HOME>/SR_T_confirmatory_results/pilot
